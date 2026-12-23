@@ -1,3 +1,16 @@
+<!--
+ Copyright (c) 2024 Contributors to the Eclipse Foundation
+
+ See the NOTICE file(s) distributed with this work for additional
+ information regarding copyright ownership.
+
+ This program and the accompanying materials are made available under
+ the terms of the Apache License, Version 2.0, which is available at
+ https://www.apache.org/licenses/LICENSE-2.0
+
+ SPDX-License-Identifier: Apache-2.0
+-->
+
 <template>
   <div style="display: grid; align-self: start; height: calc(100% - 35px); grid-auto-rows: max-content auto;">
     <h3 :class="settingsStore.colorScheme === 'dark' ? 'dark' : 'light'">Component {{service.service.index}} - Private image credentials</h3>

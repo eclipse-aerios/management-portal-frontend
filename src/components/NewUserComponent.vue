@@ -1,3 +1,16 @@
+<!--
+ Copyright (c) 2024 Contributors to the Eclipse Foundation
+
+ See the NOTICE file(s) distributed with this work for additional
+ information regarding copyright ownership.
+
+ This program and the accompanying materials are made available under
+ the terms of the Apache License, Version 2.0, which is available at
+ https://www.apache.org/licenses/LICENSE-2.0
+
+ SPDX-License-Identifier: Apache-2.0
+-->
+
 <template>
   <div style="display: grid; align-self: start; padding: 20px; width: calc(-217px + 100vw);">
     <div style="display: flex; justify-content: space-between; padding: 15px 0px 55px;">
